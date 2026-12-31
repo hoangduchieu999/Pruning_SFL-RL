@@ -1,0 +1,25 @@
+# Excluded project folders
+ideal_paper/
+img/
+latex/
+md/
+paper_ref/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Dataset and large training checkpoints
+data/
+results/**/checkpoints/
+*.pt
+*.pth
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
